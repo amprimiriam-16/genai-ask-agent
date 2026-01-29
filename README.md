@@ -1,2 +1,11 @@
-# genai-ask-agent
-GenAI demo for supply chain Q&amp;A: FastAPI backend + Streamlit UI with Agentic RAG. Retrieves glossary context via RAG, calls MCP‑style tools for data, and returns grounded answers with sources. Includes Python CI (ruff, black, pytest) via GitHub Actions. Easy to extend with Cosmos DB vectors &amp; Databricks SQL.
+# Ask SCIP (Sandbox) — Starter Repository
+
+A beginner-friendly Python project that demonstrates **LLM + RAG + MCP-style tools + Agentic RAG** with a simple UI.This sandbox uses local stubs so you can run and see an end-to-end flow without real cloud connections. Later, you can swap the stubs for **Azure Cosmos DB (vector index)** and **Databricks SQL** tools.
+
+## Quickstart (local demo)
+```bash
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+streamlit run ui/streamlit_app.py
+```
